@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Debosmita Ghosh — Data Engineer | Cloud &amp; Big Data</title>
+  <meta name="description" content="Data Engineer with 3+ years turning data chaos into cloud-native order — PySpark, Databricks, Azure, Kafka, Snowflake." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="scroll-progress"></div>
+
+  <!-- ===== Navbar ===== -->
+  <nav id="navbar">
+    <div class="nav-inner container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>DG<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#techstack">Tech Stack</a></li>
+        <li><a href="#work">Work &amp; Projects</a></li>
+        <li><a href="#awards">Awards</a></li>
+        <li><a href="#certifications">Certs</a></li>
+        <li><a href="#beyond">Beyond</a></li>
+        <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <section id="hero">
+    <canvas id="particles"></canvas>
+    <div class="container hero-grid">
+
+      <div class="hero-content">
+        <p class="hero-eyebrow">
+          <span class="dot-pulse"></span> status: <span class="status-text">always_learning.exe running...</span>
+        </p>
+        <h1 class="hero-name">Debosmita <span class="highlight-gradient">Ghosh</span></h1>
+        <div class="hero-typing-wrapper">
+          <span class="typing-prefix">$ whoami →&nbsp;</span>
+          <span id="typing-text"></span><span class="cursor-blink">|</span>
+        </div>
+
+        <!-- Catchy tagline with "I am a code under development" -->
+        <div class="hero-tagline-box">
+          <p class="hero-tagline">
+            I speak <span class="code-inline">Python</span>, <span class="code-inline">Spark</span>, and <span class="code-inline">SQL</span> fluently —
+            and occasionally <em>English</em> too. Over <strong>3+ years</strong> I've wrangled
+            <strong>8,000+ Hadoop pipelines</strong> into a sleek <strong>Databricks Medallion lakehouse</strong>
+            for <span class="amat-inline-badge">
+              <span class="amat-inline-name">Applied Materials</span>
+              <span class="amat-inline-meta">Fortune 500 · US · Semiconductor</span>
+            </span>,
+            cut cloud bills by <strong>30%</strong>, saved <strong>$20K</strong> in KPI automation,
+            and trained <strong>100+ engineers</strong> on Databricks &amp; Gen AI tooling.
+          </p>
+          <p class="hero-subtagline">
+            <span class="badge-quirky">I am a code under development</span>
+            — always shipping, never done, zero breaking changes... <em>mostly.</em>
+          </p>
+        </div>
+
+
+        <div class="hero-tech-tags">
+          <span>PySpark</span><span>Databricks</span><span>Azure</span>
+          <span>Delta Lake</span><span>Kafka</span><span>Snowflake</span>
+          <span>Python</span><span>SQL</span><span>Claude AI</span>
+        </div>
+      </div>
+
+      <!-- Visual ELT Pipeline Diagram — cloud-native ELT flow, different from About's Medallion -->
+      <div class="hero-etl-diagram">
+
+        <div class="etl-diagram-title">
+          <span class="etl-diagram-label">// CLOUD-NATIVE ELT PIPELINE</span>
+          <span class="etl-live-badge"><span class="dot-pulse-sm"></span> PROCESSING</span>
+        </div>
+
+        <!-- Step-by-step ELT pipeline, horizontal -->
+        <div class="elt-pipeline-wrap">
+
+          <!-- EXTRACT -->
+          <div class="elt-step elt-extract">
+            <div class="elt-step-num">01</div>
+            <div class="elt-step-header">
+              <span class="elt-step-name">EXTRACT</span>
+            </div>
+            <div class="elt-step-tools">
+              <span class="elt-tool tool-kafka">Kafka</span>
+              <span class="elt-tool tool-adf">ADF</span>
+              <span class="elt-tool tool-s3">S3</span>
+            </div>
+            <div class="elt-step-desc">Multi-source ingestion · streaming + batch · Autoloader triggers</div>
+          </div>
+
+          <div class="elt-connector">
+            <div class="elt-conn-line"><div class="elt-conn-dot"></div></div>
+            <div class="elt-conn-tag">raw load</div>
+            <div class="elt-conn-arrow">▶</div>
+          </div>
+
+          <!-- LOAD -->
+          <div class="elt-step elt-load">
+            <div class="elt-step-num">02</div>
+            <div class="elt-step-header">
+              <span class="elt-step-name">LOAD</span>
+            </div>
+            <div class="elt-step-tools">
+              <span class="elt-tool tool-delta">Delta Lake</span>
+              <span class="elt-tool tool-adls">ADLS Gen2</span>
+            </div>
+            <div class="elt-step-desc">ACID writes · schema evolution · checkpoint recovery</div>
+          </div>
+
+          <div class="elt-connector">
+            <div class="elt-conn-line"><div class="elt-conn-dot"></div></div>
+            <div class="elt-conn-tag">CDC merge</div>
+            <div class="elt-conn-arrow">▶</div>
+          </div>
+
+          <!-- TRANSFORM -->
+          <div class="elt-step elt-transform">
+            <div class="elt-step-num">03</div>
+            <div class="elt-step-header">
+              <span class="elt-step-name">TRANSFORM</span>
+            </div>
+            <div class="elt-step-tools">
+              <span class="elt-tool tool-spark">PySpark</span>
+              <span class="elt-tool tool-sql">Spark SQL</span>
+            </div>
+            <div class="elt-step-desc">AQE · broadcast joins · dedup · hash reconciliation</div>
+          </div>
+
+          <div class="elt-connector">
+            <div class="elt-conn-line"><div class="elt-conn-dot"></div></div>
+            <div class="elt-conn-tag">aggregate</div>
+            <div class="elt-conn-arrow">▶</div>
+          </div>
+
+          <!-- SERVE -->
+          <div class="elt-step elt-serve">
+            <div class="elt-step-num">04</div>
+            <div class="elt-step-header">
+              <span class="elt-step-name">SERVE</span>
+            </div>
+            <div class="elt-step-tools">
+              <span class="elt-tool tool-tableau">Tableau</span>
+              <span class="elt-tool tool-pbi">Power BI</span>
+            </div>
+            <div class="elt-step-desc">Business KPIs · window functions · IQR outlier detection</div>
+          </div>
+
+        </div>
+
+        <!-- Orchestration bar -->
+        <div class="elt-orch-bar">
+          <span class="elt-orch-label">Orchestration</span>
+          <span class="elt-orch-item">Redwood Scheduler</span>
+          <span class="elt-orch-sep">·</span>
+          <span class="elt-orch-item">ADF Pipelines</span>
+          <span class="elt-orch-sep">·</span>
+          <span class="elt-orch-item">Unity Catalog</span>
+          <span class="elt-orch-sep">·</span>
+          <span class="elt-orch-item">DEV → QA → PROD</span>
+        </div>
+
+        <!-- Stats row -->
+        <div class="etl-stats-row">
+          <div class="etl-stat"><strong>8,000+</strong><span>pipelines</span></div>
+          <div class="etl-stat-sep">·</div>
+          <div class="etl-stat"><strong>30%</strong><span>cost ↓</span></div>
+          <div class="etl-stat-sep">·</div>
+          <div class="etl-stat"><strong>3+</strong><span>yrs exp</span></div>
+          <div class="etl-stat-sep">·</div>
+          <div class="etl-stat"><strong>$20K</strong><span>saved</span></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="hero-scroll">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// ABOUT ME</span>
+        <h2 class="section-title">The Human Behind <span class="highlight-gradient">The Pipelines</span></h2>
+        <p class="section-subtitle">3+ years of turning data chaos into cloud-native order</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-bio fade-in">
+          <div class="about-avatar-ring">
+            <div class="avatar-inner">DG</div>
+          </div>
+          <div class="about-text">
+            <p>
+              Hey! I'm <strong>Debosmita</strong> — a Data Engineer who genuinely gets excited
+              about a well-optimised Spark job and a clean Delta table. Currently at
+              <strong>Tech Mahindra (Client: Applied Materials)</strong>, I've been on the front lines
+              of one of the biggest Hadoop → Databricks migrations you'll find outside a
+              tech giant's conference keynote.
+            </p>
+            <p>
+              I live at the intersection of <strong>big data, cloud architecture</strong>, and increasingly,
+              <strong>AI automation</strong>. I've built multi-format PySpark ETL frameworks,
+              implemented CDC-based Medallion Architecture, enforced Unity Catalog governance,
+              and wired up Claude MCP agents to automate entire SDLC workflows.
+            </p>
+            <p>
+              When I'm not optimising Spark jobs or debugging CDC merges, I'm probably
+              on a stage as a <strong>national-level classical dancer</strong>, strumming guitar,
+              painting, or training as an athlete. Three languages, four disciplines, one
+              principle: <em>relentless iteration.</em> <span class="quirky-aside">// same philosophy, different runtime</span>
+            </p>
+            <div class="about-links">
+              <a href="mailto:debosmitaghosh59@gmail.com" class="about-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                debosmitaghosh59@gmail.com
+              </a>
+              <a href="https://www.linkedin.com/in/debosmita-ghosh-b0ba9a200/" target="_blank" rel="noopener" class="about-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://github.com/debosmita-ghosh" target="_blank" rel="noopener" class="about-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architecture diagram on the right of About -->
+        <div class="arch-panel fade-in">
+          <div class="arch-panel-title">
+            <span class="section-eyebrow" style="margin:0">// MEDALLION ARCHITECTURE</span>
+            <p style="font-size:.8rem;color:var(--text-muted);margin-top:4px">Powering 8,000+ migrated pipelines</p>
+          </div>
+          <div class="arch-row">
+            <div class="arch-node"><div class="arch-label">Sources</div><div class="arch-sublabel">ServiceNow · Workday · SAP · Kafka · Elasticsearch</div></div>
+            <div class="arch-arrow"><div class="arrow-line"></div><div class="arrow-head">›</div></div>
+            <div class="arch-node"><div class="arch-label">Ingest</div><div class="arch-sublabel">ADF · Redwood · CDC</div></div>
+            <div class="arch-arrow"><div class="arrow-line"></div><div class="arrow-head">›</div></div>
+            <div class="arch-node"><div class="arch-label">ADLS Gen2</div><div class="arch-sublabel">Azure Data Lake</div></div>
+          </div>
+          <div class="arch-down-arrow">↓</div>
+          <div class="arch-medallion">
+            <div class="medallion-layer bronze fade-in">
+              <div class="layer-badge">BRONZE</div>
+              <div class="layer-title">Raw Ingestion</div>
+              <div class="layer-desc">CSV · JSON · Parquet · Qlik · Excel → Delta Lake · CDC merge</div>
+            </div>
+            <div class="medallion-arrow">→</div>
+            <div class="medallion-layer silver fade-in">
+              <div class="layer-badge">SILVER</div>
+              <div class="layer-title">Cleansed &amp; Enriched</div>
+              <div class="layer-desc">Hash reconciliation · AQE + broadcast joins · Unity Catalog</div>
+            </div>
+            <div class="medallion-arrow">→</div>
+            <div class="medallion-layer gold fade-in">
+              <div class="layer-badge">GOLD</div>
+              <div class="layer-title">Business KPIs</div>
+              <div class="layer-desc">Window functions · IQR outlier detection · Tableau / Power BI</div>
+            </div>
+          </div>
+          <div class="arch-callouts">
+            <span class="callout">30% cost reduced</span>
+            <span class="callout">AQE + multithreading</span>
+            <span class="callout">DEV → QA → PROD</span>
+            <span class="callout">Unity Catalog governance</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Tech Stack ===== -->
+  <section id="techstack" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// TECH STACK</span>
+        <h2 class="section-title">My <span class="highlight-gradient">Arsenal</span></h2>
+        <p class="section-subtitle">Every tool battle-tested on real enterprise-scale problems</p>
+      </div>
+
+      <div class="techstack-grid fade-in">
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Programming Languages</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Python</span>
+            <span class="ts-tag primary">SQL</span>
+            <span class="ts-tag">Java</span>
+            <span class="ts-tag">C</span>
+            <span class="ts-tag">Linux / Unix</span>
+            <span class="ts-tag">Bash</span>
+            <span class="ts-tag">Microsoft Excel</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Big Data Technologies</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Apache Spark</span>
+            <span class="ts-tag primary">PySpark</span>
+            <span class="ts-tag primary">Spark SQL</span>
+            <span class="ts-tag primary">Snowflake</span>
+            <span class="ts-tag">YARN</span>
+            <span class="ts-tag">Hadoop</span>
+            <span class="ts-tag">Hive</span>
+            <span class="ts-tag">Impala</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Streaming Technology</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Apache Kafka</span>
+            <span class="ts-tag primary">Spark Structured Streaming</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Cloud Computing</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Databricks</span>
+            <span class="ts-tag primary">Azure Data Factory (ADF)</span>
+            <span class="ts-tag primary">ADLS Gen2</span>
+            <span class="ts-tag primary">Unity Catalog</span>
+            <span class="ts-tag">Delta Lake</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Engineering Tools</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Data Warehousing</span>
+            <span class="ts-tag primary">ETL / ELT</span>
+            <span class="ts-tag primary">Data Modelling</span>
+            <span class="ts-tag">Azure DevOps</span>
+            <span class="ts-tag">Medallion Architecture</span>
+            <span class="ts-tag">CDC Ingestion</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Orchestration &amp; DevOps</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Redwood Scheduler</span>
+            <span class="ts-tag primary">Git</span>
+            <span class="ts-tag primary">CI / CD</span>
+            <span class="ts-tag">GitHub Actions</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">AI &amp; Emerging Tools</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Claude AI</span>
+            <span class="ts-tag primary">MCP (Multi-agent workflows)</span>
+            <span class="ts-tag primary">GitHub Copilot</span>
+            <span class="ts-tag">FastAPI</span>
+            <span class="ts-tag">Elasticsearch</span>
+            <span class="ts-tag">Neo4J</span>
+            <span class="ts-tag">Airflow</span>
+            <span class="ts-tag">Power BI</span>
+          </div>
+        </div>
+
+        <div class="ts-category">
+          <div class="ts-cat-header">
+            <span class="ts-cat-label">Generative AI</span>
+          </div>
+          <div class="ts-tags">
+            <span class="ts-tag primary">Claude AI (Anthropic)</span>
+            <span class="ts-tag primary">MCP — Multi-Agent Workflows</span>
+            <span class="ts-tag primary">GitHub Copilot</span>
+            <span class="ts-tag primary">Prompt Engineering</span>
+            <span class="ts-tag">LLM Integration</span>
+            <span class="ts-tag">AI SDLC Automation</span>
+            <span class="ts-tag">RAG Pipelines</span>
+            <span class="ts-tag">AI White Belt L1</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Work Experience + Projects (merged) ===== -->
+  <section id="work" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// EXPERIENCE &amp; PROJECTS</span>
+        <h2 class="section-title">Where I've Shipped &amp; <span class="highlight-gradient">What I've Built</span></h2>
+        <p class="section-subtitle">3+ years of enterprise data engineering — real impact, real numbers</p>
+      </div>
+
+      <!-- ── Work Experience ── -->
+      <div class="work-subsection-label fade-in">
+        <span class="subsec-tag">Work Experience</span>
+      </div>
+
+      <div class="timeline fade-in">
+        <div class="timeline-item">
+          <div class="timeline-marker">
+            <div class="timeline-dot pulse"></div>
+            <div class="timeline-line"></div>
+          </div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <div class="timeline-role">Data Engineer</div>
+                <div class="timeline-company">
+                  <span class="company-name">Tech Mahindra</span>
+                  <span class="company-client">
+                    Client: <strong class="amat-highlight">Applied Materials</strong>
+                    <span class="amat-badge">Fortune 500 · USA · Semiconductor</span>
+                    · Bengaluru, India
+                  </span>
+                </div>
+              </div>
+              <div class="timeline-date-badge">
+                <span class="live-dot"></span> Sep 2023 — Present · <strong>3+ yrs</strong>
+              </div>
+            </div>
+
+            <div class="timeline-projects">
+
+              <div class="tl-project">
+                <div class="tl-project-name">▸ Project 1 — OPUS Cloud Migration</div>
+                <div class="tl-project-stack-line">Python · SQL · Hadoop · PySpark · Databricks · ADF · Delta Lake · ADLS Gen2 · Tableau · Elasticsearch</div>
+                <ul class="tl-points">
+                  <li>Part of a cross-functional team migrating <strong>8,000+ legacy Hadoop ETL pipelines</strong> to a lakehouse architecture on Databricks using Medallion Architecture and CDC-based ingestion</li>
+                  <li>Migrated enterprise systems — ServiceNow, Ariba, Workday, Tangoe, Blackline, Kronos, Concur, WAD, BW HANA, PWA — to Azure</li>
+                  <li>Optimized distributed Spark workloads (~10K daily records) using <strong>AQE, multithreading, broadcast joins, caching</strong>, and cluster tuning — slashed compute costs by <strong>30%</strong></li>
+                  <li>Automated pipeline orchestration via <strong>Redwood Scheduler and ADF</strong>, ensuring seamless DEV → QA → PROD execution</li>
+                  <li>Developed modular PySpark ETL frameworks for multi-format ingestion (CSV, JSON, Parquet, Qlik, Excel) to Delta Lake</li>
+                  <li>Implemented data quality checks: schema validation, hash reconciliation, null/blank handling across cloud and legacy pipelines</li>
+                  <li>Designed pipeline to ingest JSON from Elasticsearch, transform into structured tables, enable bidirectional consumption via <strong>FastAPI write-back services</strong></li>
+                  <li>Resolved data lineage issues in <strong>Unity Catalog</strong> by removing unnecessary DROP statements in processing scripts</li>
+                </ul>
+                <div class="tl-stack">
+                  <span>PySpark</span><span>Databricks</span><span>Delta Lake</span><span>ADF</span><span>ADLS Gen2</span><span>Unity Catalog</span><span>Elasticsearch</span><span>FastAPI</span><span>Redwood</span>
+                </div>
+              </div>
+
+              <div class="tl-project">
+                <div class="tl-project-name">▸ Project 2 — JIRA Workflow Analytics &amp; KPI Automation (GP &amp; EERF Review Boards)</div>
+                <ul class="tl-points">
+                  <li>Engineered scalable KPI analytics platform for <strong>200+ JIRA projects</strong> using Azure Databricks (Python, PySpark) and advanced SQL — CTEs, window functions, IQR-based outlier detection</li>
+                  <li>Delivered <strong>$20K in annual savings</strong> through automated reporting</li>
+                  <li>Built Delta Lake-based monthly snapshot pipelines enabling standardized performance tracking and real-time KPI reporting across review boards</li>
+                </ul>
+                <div class="tl-stack">
+                  <span>Databricks</span><span>PySpark</span><span>Delta Lake</span><span>SQL CTEs</span><span>Window Functions</span>
+                </div>
+              </div>
+
+              <div class="tl-project">
+                <div class="tl-project-name">▸ Project 3 — AI-Driven ETL Optimization &amp; Gen AI Integration</div>
+                <div class="tl-project-stack-line">Python · Claude AI · MCP · PySpark · Azure · SQL · REST API · Selenium</div>
+                <ul class="tl-points">
+                  <li>Automated PCR and technical documentation generation using Python scripts — <strong>50% productivity improvement</strong></li>
+                  <li>Integrated <strong>Claude SDLC plugin with multi-agent workflows</strong> to automate SDLC tasks end-to-end</li>
+                  <li>Orchestrated Databricks job execution via REST APIs + Selenium web scraping engine, generating scheduled Excel reports — manual effort reduced by <strong>80–90%</strong></li>
+                  <li>Delivered enterprise training on Databricks and Claude AI (MCP, agents &amp; multi-agent workflows) to <strong>100+ users</strong>, driving <strong>45% improvement</strong> in developer productivity and platform adoption</li>
+                </ul>
+                <div class="tl-stack">
+                  <span>Claude AI</span><span>Gen AI</span><span>MCP</span><span>REST API</span><span>Selenium</span><span>Python</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ── Projects ── -->
+      <div class="work-subsection-label fade-in" style="margin-top:56px">
+        <span class="subsec-tag">Projects</span>
+      </div>
+
+      <div class="filter-bar fade-in">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="Cloud">Cloud</button>
+        <button class="filter-btn" data-filter="ETL">ETL</button>
+        <button class="filter-btn" data-filter="Analytics">Analytics</button>
+        <button class="filter-btn" data-filter="AI">AI / Gen AI</button>
+        <button class="filter-btn" data-filter="Streaming">Streaming</button>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- EPIC project — Autoloader S3 streaming pipeline -->
+        <div class="project-card project-card--epic fade-in" data-tags="Streaming,ETL,Cloud">
+          <div class="project-card-epic-banner">EPIC PROJECT</div>
+          <div class="project-header">
+            <div class="project-meta">
+              <span class="project-type enterprise">Enterprise</span>
+            </div>
+          </div>
+          <h3 class="project-title">Real-Time S3 Streaming Pipeline — Databricks Autoloader</h3>
+          <p class="project-desc">
+            End-to-end streaming ETL pipeline that continuously ingests compressed data files landing in an
+            <strong>AWS S3 bucket</strong> using <strong>Databricks Autoloader</strong> (cloudFiles). Pipeline
+            auto-detects new files, decompresses and unzips archives on the fly, applies schema inference
+            and data quality checks, then persists clean structured records into <strong>Delta Lake tables</strong>
+            with ACID guarantees — all in near real-time with automatic checkpointing and failure recovery.
+          </p>
+          <div class="project-pipeline-flow">
+            <div class="pipe-step">
+              <div class="pipe-label">S3 Bucket</div>
+              <div class="pipe-sub">Raw zip files land</div>
+            </div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step">
+              <div class="pipe-label">Autoloader</div>
+              <div class="pipe-sub">cloudFiles trigger</div>
+            </div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step">
+              <div class="pipe-label">Decompress</div>
+              <div class="pipe-sub">Unzip + clean</div>
+            </div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step">
+              <div class="pipe-label">Validate</div>
+              <div class="pipe-sub">Schema + DQ checks</div>
+            </div>
+            <div class="pipe-arrow">→</div>
+            <div class="pipe-step">
+              <div class="pipe-label">Delta Lake</div>
+              <div class="pipe-sub">ACID table dump</div>
+            </div>
+          </div>
+          <div class="project-metrics">
+            <span class="metric"><strong>Real-time</strong> ingestion</span>
+            <span class="metric"><strong>Auto</strong> schema evolution</span>
+            <span class="metric"><strong>ACID</strong> Delta writes</span>
+            <span class="metric"><strong>Zero</strong> data loss</span>
+          </div>
+          <div class="project-tech">
+            <span>Databricks Autoloader</span><span>AWS S3</span><span>PySpark Streaming</span>
+            <span>Delta Lake</span><span>cloudFiles</span><span>Python</span><span>Checkpointing</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag Streaming">Streaming</span>
+              <span class="ptag ETL">ETL</span>
+              <span class="ptag Cloud">Cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" data-tags="Cloud,ETL,Streaming">
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type enterprise">Enterprise</span></div>
+          </div>
+          <h3 class="project-title">OPUS Cloud Migration — Databricks Lakehouse</h3>
+          <p class="project-desc">
+            Migrated <strong>8,000+ legacy Hadoop ETL pipelines</strong> to Databricks Medallion Architecture with
+            CDC ingestion. 10+ enterprise systems (ServiceNow, Workday, SAP HANA) moved to Azure.
+            <strong>30% compute cost reduction</strong> via AQE, broadcast joins, and cluster tuning.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>8K+</strong> pipelines</span>
+            <span class="metric"><strong>30%</strong> cost saved</span>
+            <span class="metric"><strong>10+</strong> systems</span>
+          </div>
+          <div class="project-tech">
+            <span>PySpark</span><span>Databricks</span><span>Delta Lake</span>
+            <span>ADF</span><span>ADLS Gen2</span><span>Unity Catalog</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag Cloud">Cloud</span><span class="ptag ETL">ETL</span><span class="ptag Streaming">Streaming</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" data-tags="Analytics,ETL">
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type enterprise">Enterprise</span></div>
+          </div>
+          <h3 class="project-title">JIRA Workflow Analytics &amp; KPI Automation</h3>
+          <p class="project-desc">
+            Scalable KPI analytics platform for <strong>200+ JIRA projects</strong> — CTEs, window functions,
+            IQR outlier detection, Delta Lake monthly snapshots.
+            Delivered <strong>$20K in annual savings</strong> across GP &amp; EERF review boards.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>200+</strong> JIRA projects</span>
+            <span class="metric"><strong>$20K</strong> saved / yr</span>
+          </div>
+          <div class="project-tech">
+            <span>PySpark</span><span>Databricks</span><span>Delta Lake</span>
+            <span>SQL CTEs</span><span>Window Functions</span><span>IQR Detection</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag Analytics">Analytics</span><span class="ptag ETL">ETL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" data-tags="AI,ETL">
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type enterprise">Enterprise</span></div>
+          </div>
+          <h3 class="project-title">AI-Driven ETL Optimization &amp; Gen AI SDLC</h3>
+          <p class="project-desc">
+            Automated PCR + docs via Python scripts (<strong>50% productivity gain</strong>).
+            Claude SDLC plugin with multi-agent Gen AI workflows end-to-end.
+            Databricks orchestration via REST APIs + Selenium — manual effort cut <strong>80–90%</strong>.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>50%</strong> productivity gain</span>
+            <span class="metric"><strong>80-90%</strong> effort cut</span>
+          </div>
+          <div class="project-tech">
+            <span>Claude AI</span><span>Gen AI</span><span>MCP Agents</span>
+            <span>FastAPI</span><span>REST API</span><span>Selenium</span><span>Python</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag AI">AI / Gen AI</span><span class="ptag ETL">ETL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" data-tags="Analytics,Cloud">
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type personal">Personal</span></div>
+          </div>
+          <h3 class="project-title">Hotel Booking Analytics — Snowflake DWH</h3>
+          <p class="project-desc">
+            Snowflake data warehouse with <strong>star schema</strong>, Stages &amp; Snowpipe incremental loads.
+            Query optimisation via clustering keys — reporting latency down <strong>30%</strong>.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>30%</strong> latency reduced</span>
+            <span class="metric"><strong>Star Schema</strong> DWH</span>
+          </div>
+          <div class="project-tech">
+            <span>Snowflake</span><span>Snowpipe</span><span>SQL</span><span>Star Schema</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag Analytics">Analytics</span><span class="ptag Cloud">Cloud</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card fade-in" data-tags="AI,Analytics">
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type personal">Personal</span></div>
+          </div>
+          <h3 class="project-title">MCP Claude Dashboard — API Gateway</h3>
+          <p class="project-desc">
+            Unified API Gateway with <strong>Python FastAPI</strong> connecting Databricks, JIRA, SonarQube
+            and Elasticsearch via <strong>OAuth2</strong>. TypeScript / React frontend. Practical Gen AI MCP
+            in dev tooling &amp; data observability.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>4</strong> systems wired</span>
+            <span class="metric"><strong>OAuth2</strong> secured</span>
+          </div>
+          <div class="project-tech">
+            <span>FastAPI</span><span>React</span><span>TypeScript</span>
+            <span>Claude AI</span><span>OAuth2</span><span>Elasticsearch</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag AI">AI / Gen AI</span><span class="ptag Analytics">Analytics</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card project-card--fintech fade-in" data-tags="Analytics,ETL,Cloud">
+          <div class="project-card-fintech-banner">FINANCIAL DATA ENGINEERING</div>
+          <div class="project-header">
+            <div class="project-meta"><span class="project-type personal">Personal</span></div>
+          </div>
+          <h3 class="project-title">Trade Analytics Pipeline — Spark + Snowflake + Kafka</h3>
+          <p class="project-desc">
+            End-to-end financial data pipeline ingesting <strong>simulated FX &amp; equity order flow</strong>
+            from Kafka topics into a Snowflake data warehouse. Applied <strong>PySpark window functions</strong>
+            for rolling P&amp;L, VWAP calculation, and trade anomaly detection using IQR bounds.
+            Results served to Power BI for real-time risk analytics — demonstrating the exact
+            stack patterns used in capital markets data engineering.
+          </p>
+          <div class="project-metrics">
+            <span class="metric"><strong>VWAP</strong> + rolling P&amp;L</span>
+            <span class="metric"><strong>IQR</strong> anomaly detect</span>
+            <span class="metric"><strong>Real-time</strong> risk feed</span>
+          </div>
+          <div class="project-tech">
+            <span>PySpark</span><span>Kafka</span><span>Snowflake</span>
+            <span>Window Functions</span><span>Power BI</span><span>Python</span><span>CDC</span>
+          </div>
+          <div class="project-footer">
+            <div class="project-tags">
+              <span class="ptag Analytics">Analytics</span>
+              <span class="ptag ETL">ETL</span>
+              <span class="ptag Cloud">Cloud</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Awards ===== -->
+  <section id="awards" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// AWARDS &amp; RECOGNITION</span>
+        <h2 class="section-title">When The Work <span class="highlight-gradient">Speaks Louder</span></h2>
+        <p class="section-subtitle">Some moments the compiler didn't throw errors — and the humans noticed too</p>
+      </div>
+
+      <div class="awards-grid fade-in">
+
+        <!-- Certificate of Recognition — full-width hero card -->
+        <div class="award-card award-card--cert fade-in">
+          <div class="award-cert-ribbon">Certificate of Recognition</div>
+          <div class="award-cert-body">
+            <div class="award-cert-logo">
+              <span class="amat-logo-text">Applied <span class="amat-logo-accent">Materials</span></span>
+              <span class="amat-logo-sub">Fortune 500 · USA · Semiconductor</span>
+              <span class="amat-logo-sub" style="margin-top:4px;color:var(--accent)">FY 2024</span>
+            </div>
+            <div class="award-cert-content">
+              <div class="award-cert-title">Outstanding Contributions — FY 2024</div>
+              <div class="award-cert-desc">
+                Formally recognised by <strong class="amat-highlight">Applied Materials</strong>
+                — a <strong>Fortune 500 US semiconductor company</strong> — for exceptional contributions
+                across the OPUS Cloud Migration program and AI-driven engineering automation initiatives.
+                Delivered measurable productivity gains, <strong>$20K cost savings</strong>, and <strong>30% cloud cost reduction</strong>
+                across enterprise-scale Databricks pipelines.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Pat on the Back — TechMahindra -->
+        <div class="award-card award-card--pat fade-in">
+          <div class="award-body">
+            <div class="award-title">Pat on the Back Award</div>
+            <div class="award-issuer">
+              <span class="techm-highlight">Tech Mahindra</span> · 2024
+            </div>
+            <div class="award-desc">
+              Peer-recognised award at <strong>Tech Mahindra</strong> for going above and beyond
+              on the OPUS Cloud Migration delivery — consistently shipping high-quality PySpark pipelines,
+              unblocking teammates, and driving platform adoption across the data engineering team.
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card fade-in">
+          <div class="award-body">
+            <div class="award-title">Enterprise Trainer — Databricks &amp; Gen AI</div>
+            <div class="award-issuer"><span class="amat-highlight">Applied Materials</span> · 2024</div>
+            <div class="award-desc">
+              Delivered enterprise-wide training on Databricks &amp; Claude AI (MCP, multi-agent Gen AI workflows)
+              to <strong>100+ engineers</strong>, driving <strong>45% improvement</strong> in developer productivity.
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card fade-in">
+          <div class="award-body">
+            <div class="award-title">$20K Annual Savings via KPI Automation</div>
+            <div class="award-issuer"><span class="amat-highlight">Applied Materials</span> · 2024</div>
+            <div class="award-desc">
+              JIRA KPI analytics platform (200+ projects, IQR outlier detection, Delta Lake snapshots)
+              eliminated manual review board reporting — <strong>$20K annual operational savings</strong>.
+            </div>
+          </div>
+        </div>
+
+        <div class="award-card fade-in">
+          <div class="award-body">
+            <div class="award-title">30% Cloud Cost Reduction — Spark Optimisation</div>
+            <div class="award-issuer"><span class="amat-highlight">Applied Materials</span> · 2023–2024</div>
+            <div class="award-desc">
+              Reduced compute costs <strong>30%</strong> on the OPUS Databricks cluster via AQE, broadcast join hints,
+              multithreading strategies, intelligent caching, and cluster right-sizing.
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Certifications ===== -->
+  <section id="certifications" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// CERTIFICATIONS &amp; EDUCATION</span>
+        <h2 class="section-title">The Paper Trail <span class="highlight-gradient">That Backs It Up</span></h2>
+      </div>
+
+      <div class="edu-certs-grid">
+
+        <div class="edu-card fade-in">
+          <div class="edu-details">
+            <div class="edu-degree">Bachelor of Technology — Computer Science &amp; Engineering</div>
+            <div class="edu-school">Calcutta Institute of Engineering and Management</div>
+            <div class="edu-meta">
+              <span class="edu-year">Aug 2019 – Jun 2023 · Kolkata, India</span>
+              <span class="edu-cgpa">CGPA: <strong>9.34 / 10.0</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="certs-grid fade-in">
+          <div class="cert-card">
+            <div class="cert-name">Azure Data Engineering</div>
+            <div class="cert-issuer">Microsoft · 2024</div>
+            <div class="cert-desc">Cloud data architecture &amp; pipeline development</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-name">Data Warehouse L1</div>
+            <div class="cert-issuer">Applied Materials · 2024</div>
+            <div class="cert-desc">Advanced data warehousing fundamentals</div>
+          </div>
+          <div class="cert-card">
+            <div class="cert-name">AI White Belt Level 1</div>
+            <div class="cert-issuer">Applied Materials · 2024</div>
+            <div class="cert-desc">AI fundamentals &amp; practical applications</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Metrics / Stats ===== -->
+  <section id="metrics" class="section metrics-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// BY THE NUMBERS</span>
+        <h2 class="section-title">Impact, <span class="highlight-gradient">Measured</span></h2>
+        <p class="section-subtitle">Because "I worked hard" is not a KPI</p>
+      </div>
+
+      <div class="stats-grid fade-in">
+        <div class="stat-item">
+          <div class="stat-number" data-target="8000" data-suffix="+">0</div>
+          <div class="stat-label">Pipelines Migrated</div>
+          <div class="stat-sub">Hadoop → Databricks</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="30" data-suffix="%">0</div>
+          <div class="stat-label">Compute Cost Reduced</div>
+          <div class="stat-sub">Spark optimisation</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-prefix="$" data-target="20" data-suffix="K">0</div>
+          <div class="stat-label">Annual Savings</div>
+          <div class="stat-sub">JIRA KPI platform</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="100" data-suffix="+">0</div>
+          <div class="stat-label">Engineers Trained</div>
+          <div class="stat-sub">Databricks &amp; AI</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="90" data-suffix="%">0</div>
+          <div class="stat-label">Manual Effort Reduced</div>
+          <div class="stat-sub">AI-driven ETL</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="45" data-suffix="%">0</div>
+          <div class="stat-label">Dev Productivity Gain</div>
+          <div class="stat-sub">Post AI training</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="50" data-suffix="%">0</div>
+          <div class="stat-label">Faster Documentation</div>
+          <div class="stat-sub">PCR automation</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number" data-target="9" data-suffix=".34">0</div>
+          <div class="stat-label">Academic CGPA</div>
+          <div class="stat-sub">B.Tech CSE / 10.0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="section section-dark">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// CONTACT</span>
+        <h2 class="section-title">Let's Build Something <span class="highlight-gradient">That Doesn't Break in Prod</span></h2>
+        <p class="section-subtitle">Open to senior data engineering roles at scale — cloud-native, lakehouse, AI-driven, and built for financial-grade reliability</p>
+      </div>
+
+      <div class="contact-social-bar fade-in">
+        <a href="mailto:debosmitaghosh59@gmail.com" class="social-pill email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          debosmitaghosh59@gmail.com
+        </a>
+        <a href="tel:+919163197042" class="social-pill phone">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.63 19.79 19.79 0 01.11 2.04 2 2 0 012.11 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          +91 9163197042
+        </a>
+        <a href="https://www.linkedin.com/in/debosmita-ghosh-b0ba9a200/" target="_blank" rel="noopener" class="social-pill linkedin">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          linkedin.com/in/debosmita-ghosh
+        </a>
+        <a href="https://github.com/debosmita-ghosh" target="_blank" rel="noopener" class="social-pill github">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+          github.com/debosmita-ghosh
+        </a>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info fade-in">
+          <p class="contact-blurb">
+            Whether you're hiring for a data engineering role, want to geek out over
+            Spark optimisation strategies, or need someone who can bridge data infrastructure
+            with AI automation — my inbox is open. <br/><br/>
+            <span class="quirky-aside">// response_time.avg = "within 24 hours"</span>
+          </p>
+          <div class="contact-location">
+            <span>Bengaluru, India</span>
+            <span>Open to remote / hybrid / relocation</span>
+          </div>
+        </div>
+
+        <form class="contact-form fade-in" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="f7eb8ae4-37a5-4471-8841-0eb367efcfd3" />
+          <input type="hidden" name="subject" value="New message from portfolio contact form" />
+          <div class="form-group">
+            <label for="c-name">Name</label>
+            <input type="text" id="c-name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="c-email">Email</label>
+            <input type="email" id="c-email" name="email" placeholder="your@company.com" required />
+          </div>
+          <div class="form-group">
+            <label for="c-message">Message</label>
+            <textarea id="c-message" name="message" rows="4" placeholder="Tell me about the role or what you're building..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit-btn">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Beyond the Code ===== -->
+  <section id="beyond" class="section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-eyebrow">// BEYOND THE CODE</span>
+        <h2 class="section-title">The Human Behind <span class="highlight-gradient">The Engineer</span></h2>
+        <p class="section-subtitle">What I bring off the keyboard — discipline, stage presence, and creative thinking that transfers to every problem I solve</p>
+      </div>
+
+      <div class="beyond-grid">
+
+        <div class="beyond-card beyond-card--featured fade-in">
+          <div class="beyond-card-inner">
+            <div class="beyond-body">
+              <div class="beyond-title">National-Level Classical Dancer</div>
+              <div class="beyond-badge">National Level Competitor</div>
+              <p class="beyond-desc">
+                Trained in <strong>Bharatanatyam</strong> — competed and performed at national-level events across India.
+                Dancing at this level demands the same qualities I bring to engineering:
+                precision under pressure, relentless practice, and the ability to communicate
+                complex structure with elegance. The discipline of a classical dancer and the
+                rigour of a data engineer are, frankly, the same thing.
+              </p>
+              <div class="beyond-tags">
+                <span>Bharatanatyam</span><span>National Competitions</span><span>Discipline</span><span>Stage Presence</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="beyond-card fade-in">
+          <div class="beyond-body">
+            <div class="beyond-title">Guitarist</div>
+            <p class="beyond-desc">
+              Guitar teaches you what distributed systems demand: timing, harmony, and knowing
+              when to lead the melody and when to hold the rhythm. Pattern recognition and
+              patience — skills that transfer directly to debugging a 3 AM pipeline failure.
+            </p>
+            <div class="beyond-tags">
+              <span>Music Theory</span><span>Pattern Recognition</span><span>Creative Problem-Solving</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="beyond-card fade-in">
+          <div class="beyond-body">
+            <div class="beyond-title">Painter</div>
+            <p class="beyond-desc">
+              Canvas work trains the eye for composition and detail — translating complexity
+              into something visually clear. The same instinct shapes how I design Medallion
+              architectures, data models, and dashboards: structured, readable, and purposeful.
+            </p>
+            <div class="beyond-tags">
+              <span>Visual Thinking</span><span>Composition</span><span>Attention to Detail</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="beyond-card fade-in">
+          <div class="beyond-body">
+            <div class="beyond-title">Athlete</div>
+            <p class="beyond-desc">
+              Sport builds the mental resilience to push through hard problems, embrace
+              iteration, and compete with a team mindset. On the track or optimising a
+              Spark cluster — the goal is always the same: finish faster and stronger
+              than yesterday.
+            </p>
+            <div class="beyond-tags">
+              <span>Resilience</span><span>Team Mindset</span><span>Competitive Drive</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="languages-row fade-in">
+        <div class="languages-label">
+          <span class="section-eyebrow" style="margin:0">// LANGUAGES</span>
+        </div>
+        <div class="languages-pills">
+          <div class="lang-pill">
+            <span class="lang-name">English</span>
+            <span class="lang-level">Professional</span>
+          </div>
+          <div class="lang-pill">
+            <span class="lang-name">Hindi</span>
+            <span class="lang-level">Fluent</span>
+          </div>
+          <div class="lang-pill">
+            <span class="lang-name">Bengali</span>
+            <span class="lang-level">Native</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <strong>Debosmita Ghosh</strong> · Data Engineer · Bengaluru, India
+      </p>
+      <div class="footer-links">
+        <a href="mailto:debosmitaghosh59@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/debosmita-ghosh-b0ba9a200/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/debosmita-ghosh" target="_blank" rel="noopener">GitHub</a>
+        <a href="tel:+919163197042">+91 9163197042</a>
+      </div>
+    </div>
+  </footer>
+
+  <button id="back-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
